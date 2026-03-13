@@ -1,0 +1,138 @@
+ body{
+    background-color: rgb(253, 238, 219);
+    margin-left: 550px;
+    
+}
+
+.sub{
+    background-color: white;
+    align-items: center;
+    width: 600px;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+img{
+    border-radius: 10px;
+    align-items: center;
+    /* margin-left: 165px ; */
+    width: 98%;
+}
+
+
+.prep{
+    background-color: rgb(250, 235, 250);
+    padding: 14px;
+    border-radius: 9px;
+    margin-top: 30px;
+}
+
+.time{
+    color: rgb(112, 2, 112);
+    margin: 22px;
+}
+
+ul{
+    margin: 4px;
+    margin-left: -20px;
+}
+
+ul li{
+    margin: 7px;
+}
+
+.ingre{
+    color: rgba(128, 33, 33, 0.89);
+    margin: 3px;
+    margin-top: 30px;
+    font-size: 27px;
+}
+
+.instr{
+     color: rgba(128, 33, 33, 0.89);
+     margin: 3px;
+     margin-top: 30px;
+     font-size: 27px;
+}
+
+
+.tri{
+    display: flex;
+    gap: 1;
+    margin-left: 5px;
+}
+
+    
+hr{
+    opacity: 0.2;
+    margin-top: 30px;
+}
+
+li{
+     margin: 11px;
+     font-size: 16px;
+}
+
+hr{
+    opacity: 0.2;
+    margin-top: 30px;
+}
+
+.num{
+    color: rgba(128, 33, 33, 0.89);
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+.nutri{
+     color: rgba(128, 33, 33, 0.89);
+     margin: 3px;
+     margin-top: 30px;
+     font-size: 27px;
+}
+
+.table{
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+.cal{
+    margin: 30px;
+    font-size: 16px;
+}
+
+.carbs{
+    margin: 30px;
+    font-size: 16px;
+}
+
+.pro{
+    margin: 30px;
+    font-size: 16px;
+}
+
+.fat{
+    margin: 30px;
+    font-size: 16px;
+}
+
+span{
+    font-weight: bold; 
+    font-size: 16px;
+}
+
+.gh{
+    margin-left: 249px;
+}
+.ab{
+    margin-left: 263px;
+}
+
+.cd{
+    margin-left: 252px;
+}
+
+.ef{
+    margin-left: 278px;
+}
+ 
